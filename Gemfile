@@ -62,7 +62,7 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
-gem "rails_event_store", "~> 2.19.2"
+gem "rails_event_store", "~> 3.0.0"
 
 # database
 gem "pg"
